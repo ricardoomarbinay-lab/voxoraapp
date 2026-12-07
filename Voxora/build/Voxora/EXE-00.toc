@@ -1,0 +1,1418 @@
+('C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+ 'predeterminado\\Voxora\\dist\\Voxora.exe',
+ False,
+ False,
+ False,
+ ['C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+  'predeterminado\\Voxora\\assets\\voxora.ico'],
+ versioninfo.VSVersionInfo(ffi=versioninfo.FixedFileInfo(filevers=(1, 1, 0, 0), prodvers=(1, 1, 0, 0), mask=0x3f, flags=0x0, OS=0x40004, fileType=1, subtype=0x0, date=(0, 0)), kids=[versioninfo.StringFileInfo([versioninfo.StringTable('040904B0', [versioninfo.StringStruct('CompanyName', 'Voxora'), versioninfo.StringStruct('FileDescription', 'Voxora · Estudio de voz Crystal para Discord'), versioninfo.StringStruct('FileVersion', '1.1.0'), versioninfo.StringStruct('InternalName', 'Voxora'), versioninfo.StringStruct('OriginalFilename', 'Voxora.exe'), versioninfo.StringStruct('ProductName', 'Voxora Voice Studio'), versioninfo.StringStruct('ProductVersion', '1.1.0'), versioninfo.StringStruct('LegalCopyright', 'Copyright © 2026 Voxora. SoundTouch bajo LGPL 2.1.')])]), versioninfo.VarFileInfo([versioninfo.VarStruct('Translation', [1033, 1200])])]),
+ False,
+ False,
+ b'<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<assembly xmlns='
+ b'"urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">\n  <trustInfo x'
+ b'mlns="urn:schemas-microsoft-com:asm.v3">\n    <security>\n      <requested'
+ b'Privileges>\n        <requestedExecutionLevel level="asInvoker" uiAccess='
+ b'"false"/>\n      </requestedPrivileges>\n    </security>\n  </trustInfo>\n  '
+ b'<compatibility xmlns="urn:schemas-microsoft-com:compatibility.v1">\n    <'
+ b'application>\n      <supportedOS Id="{e2011457-1546-43c5-a5fe-008deee3d3f'
+ b'0}"/>\n      <supportedOS Id="{35138b9a-5d96-4fbd-8e2d-a2440225f93a}"/>\n '
+ b'     <supportedOS Id="{4a2f28e3-53b9-4441-ba9c-d69d4a4a6e38}"/>\n      <s'
+ b'upportedOS Id="{1f676c76-80e1-4239-95bb-83d0f6d0da78}"/>\n      <supporte'
+ b'dOS Id="{8e0f7a12-bfb3-4fe8-b9a5-48fd50a15a9a}"/>\n    </application>\n  <'
+ b'/compatibility>\n  <application xmlns="urn:schemas-microsoft-com:asm.v3">'
+ b'\n    <windowsSettings>\n      <longPathAware xmlns="http://schemas.micros'
+ b'oft.com/SMI/2016/WindowsSettings">true</longPathAware>\n    </windowsSett'
+ b'ings>\n  </application>\n  <dependency>\n    <dependentAssembly>\n      <ass'
+ b'emblyIdentity type="win32" name="Microsoft.Windows.Common-Controls" version='
+ b'"6.0.0.0" processorArchitecture="*" publicKeyToken="6595b64144ccf1df" langua'
+ b'ge="*"/>\n    </dependentAssembly>\n  </dependency>\n</assembly>',
+ True,
+ False,
+ None,
+ None,
+ None,
+ 'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+ 'predeterminado\\Voxora\\build\\Voxora\\Voxora.pkg',
+ [('pyi-contents-directory _internal', '', 'OPTION'),
+  ('PYZ-00.pyz',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\build\\Voxora\\PYZ-00.pyz',
+   'PYZ'),
+  ('struct',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\build\\Voxora\\localpycs\\struct.pyc',
+   'PYMODULE'),
+  ('pyimod01_archive',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\build\\Voxora\\localpycs\\pyimod01_archive.pyc',
+   'PYMODULE'),
+  ('pyimod02_importers',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\build\\Voxora\\localpycs\\pyimod02_importers.pyc',
+   'PYMODULE'),
+  ('pyimod03_ctypes',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\build\\Voxora\\localpycs\\pyimod03_ctypes.pyc',
+   'PYMODULE'),
+  ('pyimod04_pywin32',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\build\\Voxora\\localpycs\\pyimod04_pywin32.pyc',
+   'PYMODULE'),
+  ('pyiboot01_bootstrap',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PyInstaller\\loader\\pyiboot01_bootstrap.py',
+   'PYSOURCE'),
+  ('pyi_rth_inspect',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py',
+   'PYSOURCE'),
+  ('pyi_rth_pyside6',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pyside6.py',
+   'PYSOURCE'),
+  ('pyi_rth_pkgutil',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pkgutil.py',
+   'PYSOURCE'),
+  ('pyi_rth_multiprocessing',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_multiprocessing.py',
+   'PYSOURCE'),
+  ('run_voxora',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\run_voxora.py',
+   'PYSOURCE'),
+  ('vendor\\soundtouch\\SoundTouchDLL_x64.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\vendor\\soundtouch\\SoundTouchDLL_x64.dll',
+   'BINARY'),
+  ('python313.dll',
+   'C:\\Users\\ricar\\AppData\\Local\\Programs\\Python\\Python313\\python313.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\styles\\qmodernwindowsstyle.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\plugins\\styles\\qmodernwindowsstyle.dll',
+   'BINARY'),
+  ('PySide6\\opengl32sw.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\opengl32sw.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\tls\\qopensslbackend.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\plugins\\tls\\qopensslbackend.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\networkinformation\\qnetworklistmanager.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\plugins\\networkinformation\\qnetworklistmanager.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\tls\\qschannelbackend.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\plugins\\tls\\qschannelbackend.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\tls\\qcertonlybackend.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\plugins\\tls\\qcertonlybackend.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qtiff.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qtiff.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qjpeg.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qjpeg.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qwebp.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qwebp.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\iconengines\\qsvgicon.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\plugins\\iconengines\\qsvgicon.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qtga.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qtga.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qsvg.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qsvg.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qwbmp.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qwbmp.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\platforms\\qoffscreen.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\plugins\\platforms\\qoffscreen.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\platforms\\qwindows.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\plugins\\platforms\\qwindows.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\generic\\qtuiotouchplugin.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\plugins\\generic\\qtuiotouchplugin.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qico.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qico.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qicns.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qicns.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qgif.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qgif.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\platforms\\qdirect2d.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\plugins\\platforms\\qdirect2d.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\platforms\\qminimal.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\plugins\\platforms\\qminimal.dll',
+   'BINARY'),
+  ('numpy.libs\\libscipy_openblas64_-4e39871015dc1470c682dc512497ee22.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-4e39871015dc1470c682dc512497ee22.dll',
+   'BINARY'),
+  ('numpy.libs\\msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy.libs\\msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll',
+   'BINARY'),
+  ('_sounddevice_data\\portaudio-binaries\\libportaudio64bit-asio.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\_sounddevice_data\\portaudio-binaries\\libportaudio64bit-asio.dll',
+   'BINARY'),
+  ('_sounddevice_data\\portaudio-binaries\\libportaudio32bit-asio.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\_sounddevice_data\\portaudio-binaries\\libportaudio32bit-asio.dll',
+   'BINARY'),
+  ('_sounddevice_data\\portaudio-binaries\\libportaudioarm64-asio.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\_sounddevice_data\\portaudio-binaries\\libportaudioarm64-asio.dll',
+   'BINARY'),
+  ('_sounddevice_data\\portaudio-binaries\\libportaudio64bit.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\_sounddevice_data\\portaudio-binaries\\libportaudio64bit.dll',
+   'BINARY'),
+  ('_sounddevice_data\\portaudio-binaries\\libportaudioarm64.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\_sounddevice_data\\portaudio-binaries\\libportaudioarm64.dll',
+   'BINARY'),
+  ('_sounddevice_data\\portaudio-binaries\\libportaudio32bit.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\_sounddevice_data\\portaudio-binaries\\libportaudio32bit.dll',
+   'BINARY'),
+  ('select.pyd',
+   'C:\\Users\\ricar\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\select.pyd',
+   'EXTENSION'),
+  ('_decimal.pyd',
+   'C:\\Users\\ricar\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\_decimal.pyd',
+   'EXTENSION'),
+  ('_hashlib.pyd',
+   'C:\\Users\\ricar\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\_hashlib.pyd',
+   'EXTENSION'),
+  ('_socket.pyd',
+   'C:\\Users\\ricar\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\_socket.pyd',
+   'EXTENSION'),
+  ('unicodedata.pyd',
+   'C:\\Users\\ricar\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\unicodedata.pyd',
+   'EXTENSION'),
+  ('_lzma.pyd',
+   'C:\\Users\\ricar\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\_lzma.pyd',
+   'EXTENSION'),
+  ('_bz2.pyd',
+   'C:\\Users\\ricar\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\_bz2.pyd',
+   'EXTENSION'),
+  ('_multiprocessing.pyd',
+   'C:\\Users\\ricar\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\_multiprocessing.pyd',
+   'EXTENSION'),
+  ('pyexpat.pyd',
+   'C:\\Users\\ricar\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\pyexpat.pyd',
+   'EXTENSION'),
+  ('_ssl.pyd',
+   'C:\\Users\\ricar\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\_ssl.pyd',
+   'EXTENSION'),
+  ('_ctypes.pyd',
+   'C:\\Users\\ricar\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\_ctypes.pyd',
+   'EXTENSION'),
+  ('_queue.pyd',
+   'C:\\Users\\ricar\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\_queue.pyd',
+   'EXTENSION'),
+  ('PySide6\\QtWidgets.pyd',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\QtWidgets.pyd',
+   'EXTENSION'),
+  ('shiboken6\\Shiboken.pyd',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\shiboken6\\Shiboken.pyd',
+   'EXTENSION'),
+  ('PySide6\\QtNetwork.pyd',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\QtNetwork.pyd',
+   'EXTENSION'),
+  ('PySide6\\QtGui.pyd',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\QtGui.pyd',
+   'EXTENSION'),
+  ('PySide6\\QtCore.pyd',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\QtCore.pyd',
+   'EXTENSION'),
+  ('numpy\\_core\\_multiarray_tests.cp313-win_amd64.pyd',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy\\_core\\_multiarray_tests.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\_core\\_multiarray_umath.cp313-win_amd64.pyd',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy\\_core\\_multiarray_umath.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('_overlapped.pyd',
+   'C:\\Users\\ricar\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\_overlapped.pyd',
+   'EXTENSION'),
+  ('_asyncio.pyd',
+   'C:\\Users\\ricar\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\_asyncio.pyd',
+   'EXTENSION'),
+  ('_wmi.pyd',
+   'C:\\Users\\ricar\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\_wmi.pyd',
+   'EXTENSION'),
+  ('numpy\\linalg\\_umath_linalg.cp313-win_amd64.pyd',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy\\linalg\\_umath_linalg.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\mtrand.cp313-win_amd64.pyd',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy\\random\\mtrand.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\bit_generator.cp313-win_amd64.pyd',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy\\random\\bit_generator.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_sfc64.cp313-win_amd64.pyd',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy\\random\\_sfc64.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_philox.cp313-win_amd64.pyd',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy\\random\\_philox.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_pcg64.cp313-win_amd64.pyd',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy\\random\\_pcg64.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_mt19937.cp313-win_amd64.pyd',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy\\random\\_mt19937.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_generator.cp313-win_amd64.pyd',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy\\random\\_generator.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_common.cp313-win_amd64.pyd',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy\\random\\_common.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_bounded_integers.cp313-win_amd64.pyd',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy\\random\\_bounded_integers.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\fft\\_pocketfft_umath.cp313-win_amd64.pyd',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy\\fft\\_pocketfft_umath.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('_cffi_backend.cp313-win_amd64.pyd',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\_cffi_backend.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('pedalboard_native.cp313-win_amd64.pyd',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard_native.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('_uuid.pyd',
+   'C:\\Users\\ricar\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\_uuid.pyd',
+   'EXTENSION'),
+  ('PySide6\\QtOpenGL.pyd',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\QtOpenGL.pyd',
+   'EXTENSION'),
+  ('PySide6\\QtOpenGLWidgets.pyd',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\QtOpenGLWidgets.pyd',
+   'EXTENSION'),
+  ('VCRUNTIME140.dll',
+   'C:\\Users\\ricar\\AppData\\Local\\Programs\\Python\\Python313\\VCRUNTIME140.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Core.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\Qt6Core.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Gui.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\Qt6Gui.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Widgets.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\Qt6Widgets.dll',
+   'BINARY'),
+  ('shiboken6\\MSVCP140.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\shiboken6\\MSVCP140.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Network.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\Qt6Network.dll',
+   'BINARY'),
+  ('VCRUNTIME140_1.dll',
+   'C:\\Users\\ricar\\AppData\\Local\\Programs\\Python\\Python313\\VCRUNTIME140_1.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Svg.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\Qt6Svg.dll',
+   'BINARY'),
+  ('libcrypto-3.dll',
+   'C:\\Users\\ricar\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\libcrypto-3.dll',
+   'BINARY'),
+  ('libssl-3.dll',
+   'C:\\Users\\ricar\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\libssl-3.dll',
+   'BINARY'),
+  ('libffi-8.dll',
+   'C:\\Users\\ricar\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\libffi-8.dll',
+   'BINARY'),
+  ('PySide6\\pyside6.abi3.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\pyside6.abi3.dll',
+   'BINARY'),
+  ('PySide6\\VCRUNTIME140_1.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\VCRUNTIME140_1.dll',
+   'BINARY'),
+  ('python3.dll',
+   'C:\\Users\\ricar\\AppData\\Local\\Programs\\Python\\Python313\\python3.dll',
+   'BINARY'),
+  ('PySide6\\VCRUNTIME140.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\VCRUNTIME140.dll',
+   'BINARY'),
+  ('shiboken6\\shiboken6.abi3.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\shiboken6\\shiboken6.abi3.dll',
+   'BINARY'),
+  ('PySide6\\MSVCP140.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\MSVCP140.dll',
+   'BINARY'),
+  ('shiboken6\\VCRUNTIME140_1.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\shiboken6\\VCRUNTIME140_1.dll',
+   'BINARY'),
+  ('shiboken6\\VCRUNTIME140.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\shiboken6\\VCRUNTIME140.dll',
+   'BINARY'),
+  ('PySide6\\MSVCP140_2.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\MSVCP140_2.dll',
+   'BINARY'),
+  ('PySide6\\Qt6OpenGL.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\Qt6OpenGL.dll',
+   'BINARY'),
+  ('PySide6\\Qt6OpenGLWidgets.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\Qt6OpenGLWidgets.dll',
+   'BINARY'),
+  ('PySide6\\MSVCP140_1.dll',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\MSVCP140_1.dll',
+   'BINARY'),
+  ('assets\\voxora.ico',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\assets\\voxora.ico',
+   'DATA'),
+  ('pedalboard\\AudioUnitParser.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\AudioUnitParser.h',
+   'DATA'),
+  ('pedalboard\\AudioUnitParser.mm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\AudioUnitParser.mm',
+   'DATA'),
+  ('pedalboard\\BufferUtils.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\BufferUtils.h',
+   'DATA'),
+  ('pedalboard\\ExternalPlugin.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\ExternalPlugin.h',
+   'DATA'),
+  ('pedalboard\\JuceHeader.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\JuceHeader.h',
+   'DATA'),
+  ('pedalboard\\JucePlugin.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\JucePlugin.h',
+   'DATA'),
+  ('pedalboard\\Plugin.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\Plugin.h',
+   'DATA'),
+  ('pedalboard\\PluginContainer.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\PluginContainer.h',
+   'DATA'),
+  ('pedalboard\\RubberbandPlugin.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\RubberbandPlugin.h',
+   'DATA'),
+  ('pedalboard\\StreamUtils.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\StreamUtils.h',
+   'DATA'),
+  ('pedalboard\\TimeStretch.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\TimeStretch.h',
+   'DATA'),
+  ('pedalboard\\io\\AudioFile.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\io\\AudioFile.h',
+   'DATA'),
+  ('pedalboard\\io\\AudioFileInit.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\io\\AudioFileInit.h',
+   'DATA'),
+  ('pedalboard\\io\\AudioStream.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\io\\AudioStream.h',
+   'DATA'),
+  ('pedalboard\\io\\LameMP3AudioFormat.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\io\\LameMP3AudioFormat.h',
+   'DATA'),
+  ('pedalboard\\io\\ParallelMP3Encoder.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\io\\ParallelMP3Encoder.h',
+   'DATA'),
+  ('pedalboard\\io\\PythonFileLike.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\io\\PythonFileLike.h',
+   'DATA'),
+  ('pedalboard\\io\\PythonInputStream.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\io\\PythonInputStream.h',
+   'DATA'),
+  ('pedalboard\\io\\PythonOutputStream.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\io\\PythonOutputStream.h',
+   'DATA'),
+  ('pedalboard\\io\\ReadableAudioFile.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\io\\ReadableAudioFile.h',
+   'DATA'),
+  ('pedalboard\\io\\ResampledReadableAudioFile.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\io\\ResampledReadableAudioFile.h',
+   'DATA'),
+  ('pedalboard\\io\\StreamResampler.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\io\\StreamResampler.h',
+   'DATA'),
+  ('pedalboard\\io\\WriteableAudioFile.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\io\\WriteableAudioFile.h',
+   'DATA'),
+  ('pedalboard\\io\\WriteableAudioFileFlags.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\io\\WriteableAudioFileFlags.h',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\include_juce_audio_basics.cpp',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\include_juce_audio_basics.cpp',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\include_juce_audio_basics.mm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\include_juce_audio_basics.mm',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\include_juce_audio_devices.cpp',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\include_juce_audio_devices.cpp',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\include_juce_audio_devices.mm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\include_juce_audio_devices.mm',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\include_juce_audio_formats.cpp',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\include_juce_audio_formats.cpp',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\include_juce_audio_formats.mm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\include_juce_audio_formats.mm',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\include_juce_audio_processors.cpp',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\include_juce_audio_processors.cpp',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\include_juce_audio_processors.mm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\include_juce_audio_processors.mm',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\include_juce_core.cpp',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\include_juce_core.cpp',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\include_juce_core.mm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\include_juce_core.mm',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\include_juce_data_structures.cpp',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\include_juce_data_structures.cpp',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\include_juce_data_structures.mm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\include_juce_data_structures.mm',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\include_juce_dsp.cpp',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\include_juce_dsp.cpp',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\include_juce_dsp.mm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\include_juce_dsp.mm',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\include_juce_events.cpp',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\include_juce_events.cpp',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\include_juce_events.mm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\include_juce_events.mm',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\include_juce_graphics.cpp',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\include_juce_graphics.cpp',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\include_juce_graphics.mm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\include_juce_graphics.mm',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\include_juce_gui_basics.cpp',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\include_juce_gui_basics.cpp',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\include_juce_gui_basics.mm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\include_juce_gui_basics.mm',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\include_juce_gui_extra.cpp',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\include_juce_gui_extra.cpp',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\include_juce_gui_extra.mm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\include_juce_gui_extra.mm',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\juce_BlockingConvolution.cpp',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\juce_BlockingConvolution.cpp',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\juce_BlockingConvolution.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\juce_BlockingConvolution.h',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\juce_FastWindowedSincInterpolators.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\juce_FastWindowedSincInterpolators.h',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\juce_PatchedFLACAudioFormat.cpp',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\juce_PatchedFLACAudioFormat.cpp',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\juce_PatchedFLACAudioFormat.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\juce_PatchedFLACAudioFormat.h',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\juce_PatchedMP3AudioFormat.cpp',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\juce_PatchedMP3AudioFormat.cpp',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\juce_PatchedMP3AudioFormat.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\juce_PatchedMP3AudioFormat.h',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\juce_PatchedVST3PluginFormat.cpp',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\juce_PatchedVST3PluginFormat.cpp',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\juce_PatchedVST3PluginFormat.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\juce_PatchedVST3PluginFormat.h',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\juce_PatchedWavAudioFormat.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\juce_PatchedWavAudioFormat.h',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\juce_mac_PatchedWindowing.mm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\juce_mac_PatchedWindowing.mm',
+   'DATA'),
+  ('pedalboard\\juce_overrides\\juce_patched_gui_basics.cpp',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\juce_overrides\\juce_patched_gui_basics.cpp',
+   'DATA'),
+  ('pedalboard\\plugin_templates\\FixedBlockSize.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\plugin_templates\\FixedBlockSize.h',
+   'DATA'),
+  ('pedalboard\\plugin_templates\\ForceMono.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\plugin_templates\\ForceMono.h',
+   'DATA'),
+  ('pedalboard\\plugin_templates\\PrimeWithSilence.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\plugin_templates\\PrimeWithSilence.h',
+   'DATA'),
+  ('pedalboard\\plugin_templates\\Resample.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\plugin_templates\\Resample.h',
+   'DATA'),
+  ('pedalboard\\plugins\\AddLatency.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\plugins\\AddLatency.h',
+   'DATA'),
+  ('pedalboard\\plugins\\Bitcrush.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\plugins\\Bitcrush.h',
+   'DATA'),
+  ('pedalboard\\plugins\\BrickwallLimiter.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\plugins\\BrickwallLimiter.h',
+   'DATA'),
+  ('pedalboard\\plugins\\Chain.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\plugins\\Chain.h',
+   'DATA'),
+  ('pedalboard\\plugins\\Chorus.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\plugins\\Chorus.h',
+   'DATA'),
+  ('pedalboard\\plugins\\Clipping.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\plugins\\Clipping.h',
+   'DATA'),
+  ('pedalboard\\plugins\\Compressor.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\plugins\\Compressor.h',
+   'DATA'),
+  ('pedalboard\\plugins\\Convolution.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\plugins\\Convolution.h',
+   'DATA'),
+  ('pedalboard\\plugins\\Delay.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\plugins\\Delay.h',
+   'DATA'),
+  ('pedalboard\\plugins\\Distortion.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\plugins\\Distortion.h',
+   'DATA'),
+  ('pedalboard\\plugins\\GSMFullRateCompressor.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\plugins\\GSMFullRateCompressor.h',
+   'DATA'),
+  ('pedalboard\\plugins\\Gain.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\plugins\\Gain.h',
+   'DATA'),
+  ('pedalboard\\plugins\\HighpassFilter.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\plugins\\HighpassFilter.h',
+   'DATA'),
+  ('pedalboard\\plugins\\IIRFilters.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\plugins\\IIRFilters.h',
+   'DATA'),
+  ('pedalboard\\plugins\\Invert.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\plugins\\Invert.h',
+   'DATA'),
+  ('pedalboard\\plugins\\LadderFilter.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\plugins\\LadderFilter.h',
+   'DATA'),
+  ('pedalboard\\plugins\\Limiter.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\plugins\\Limiter.h',
+   'DATA'),
+  ('pedalboard\\plugins\\LowpassFilter.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\plugins\\LowpassFilter.h',
+   'DATA'),
+  ('pedalboard\\plugins\\MP3Compressor.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\plugins\\MP3Compressor.h',
+   'DATA'),
+  ('pedalboard\\plugins\\Mix.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\plugins\\Mix.h',
+   'DATA'),
+  ('pedalboard\\plugins\\NoiseGate.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\plugins\\NoiseGate.h',
+   'DATA'),
+  ('pedalboard\\plugins\\Phaser.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\plugins\\Phaser.h',
+   'DATA'),
+  ('pedalboard\\plugins\\PitchShift.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\plugins\\PitchShift.h',
+   'DATA'),
+  ('pedalboard\\plugins\\Reverb.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\plugins\\Reverb.h',
+   'DATA'),
+  ('pedalboard\\process.h',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\process.h',
+   'DATA'),
+  ('pedalboard\\py.typed',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\py.typed',
+   'DATA'),
+  ('pedalboard\\python_bindings.cpp',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\pedalboard\\python_bindings.cpp',
+   'DATA'),
+  ('qtawesome\\fonts\\codicon-0.0.36.ttf',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\qtawesome\\fonts\\codicon-0.0.36.ttf',
+   'DATA'),
+  ('qtawesome\\fonts\\codicon-charmap-0.0.36.json',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\qtawesome\\fonts\\codicon-charmap-0.0.36.json',
+   'DATA'),
+  ('qtawesome\\fonts\\elusiveicons-webfont-2.0.ttf',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\qtawesome\\fonts\\elusiveicons-webfont-2.0.ttf',
+   'DATA'),
+  ('qtawesome\\fonts\\elusiveicons-webfont-charmap-2.0.json',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\qtawesome\\fonts\\elusiveicons-webfont-charmap-2.0.json',
+   'DATA'),
+  ('qtawesome\\fonts\\fontawesome5-brands-webfont-5.15.4.ttf',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\qtawesome\\fonts\\fontawesome5-brands-webfont-5.15.4.ttf',
+   'DATA'),
+  ('qtawesome\\fonts\\fontawesome5-brands-webfont-charmap-5.15.4.json',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\qtawesome\\fonts\\fontawesome5-brands-webfont-charmap-5.15.4.json',
+   'DATA'),
+  ('qtawesome\\fonts\\fontawesome5-regular-webfont-5.15.4.ttf',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\qtawesome\\fonts\\fontawesome5-regular-webfont-5.15.4.ttf',
+   'DATA'),
+  ('qtawesome\\fonts\\fontawesome5-regular-webfont-charmap-5.15.4.json',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\qtawesome\\fonts\\fontawesome5-regular-webfont-charmap-5.15.4.json',
+   'DATA'),
+  ('qtawesome\\fonts\\fontawesome5-solid-webfont-5.15.4.ttf',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\qtawesome\\fonts\\fontawesome5-solid-webfont-5.15.4.ttf',
+   'DATA'),
+  ('qtawesome\\fonts\\fontawesome5-solid-webfont-charmap-5.15.4.json',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\qtawesome\\fonts\\fontawesome5-solid-webfont-charmap-5.15.4.json',
+   'DATA'),
+  ('qtawesome\\fonts\\fontawesome6-brands-webfont-6.7.2.ttf',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\qtawesome\\fonts\\fontawesome6-brands-webfont-6.7.2.ttf',
+   'DATA'),
+  ('qtawesome\\fonts\\fontawesome6-brands-webfont-charmap-6.7.2.json',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\qtawesome\\fonts\\fontawesome6-brands-webfont-charmap-6.7.2.json',
+   'DATA'),
+  ('qtawesome\\fonts\\fontawesome6-regular-webfont-6.7.2.ttf',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\qtawesome\\fonts\\fontawesome6-regular-webfont-6.7.2.ttf',
+   'DATA'),
+  ('qtawesome\\fonts\\fontawesome6-regular-webfont-charmap-6.7.2.json',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\qtawesome\\fonts\\fontawesome6-regular-webfont-charmap-6.7.2.json',
+   'DATA'),
+  ('qtawesome\\fonts\\fontawesome6-solid-webfont-6.7.2.ttf',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\qtawesome\\fonts\\fontawesome6-solid-webfont-6.7.2.ttf',
+   'DATA'),
+  ('qtawesome\\fonts\\fontawesome6-solid-webfont-charmap-6.7.2.json',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\qtawesome\\fonts\\fontawesome6-solid-webfont-charmap-6.7.2.json',
+   'DATA'),
+  ('qtawesome\\fonts\\materialdesignicons5-webfont-5.9.55.ttf',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\qtawesome\\fonts\\materialdesignicons5-webfont-5.9.55.ttf',
+   'DATA'),
+  ('qtawesome\\fonts\\materialdesignicons5-webfont-charmap-5.9.55.json',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\qtawesome\\fonts\\materialdesignicons5-webfont-charmap-5.9.55.json',
+   'DATA'),
+  ('qtawesome\\fonts\\materialdesignicons6-webfont-6.9.96.ttf',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\qtawesome\\fonts\\materialdesignicons6-webfont-6.9.96.ttf',
+   'DATA'),
+  ('qtawesome\\fonts\\materialdesignicons6-webfont-charmap-6.9.96.json',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\qtawesome\\fonts\\materialdesignicons6-webfont-charmap-6.9.96.json',
+   'DATA'),
+  ('qtawesome\\fonts\\phosphor-1.3.0.ttf',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\qtawesome\\fonts\\phosphor-1.3.0.ttf',
+   'DATA'),
+  ('qtawesome\\fonts\\phosphor-charmap-1.3.0.json',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\qtawesome\\fonts\\phosphor-charmap-1.3.0.json',
+   'DATA'),
+  ('qtawesome\\fonts\\remixicon-2.5.0.ttf',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\qtawesome\\fonts\\remixicon-2.5.0.ttf',
+   'DATA'),
+  ('qtawesome\\fonts\\remixicon-charmap-2.5.0.json',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\qtawesome\\fonts\\remixicon-charmap-2.5.0.json',
+   'DATA'),
+  ('vendor\\soundtouch\\COPYING.TXT',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\vendor\\soundtouch\\COPYING.TXT',
+   'DATA'),
+  ('voxora\\assets\\fonts\\Manrope-Variable.ttf',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\voxora\\assets\\fonts\\Manrope-Variable.ttf',
+   'DATA'),
+  ('voxora\\assets\\fonts\\OFL-Manrope.txt',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\voxora\\assets\\fonts\\OFL-Manrope.txt',
+   'DATA'),
+  ('voxora\\assets\\fonts\\OFL-Outfit.txt',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\voxora\\assets\\fonts\\OFL-Outfit.txt',
+   'DATA'),
+  ('voxora\\assets\\fonts\\Outfit-Variable.ttf',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\voxora\\assets\\fonts\\Outfit-Variable.ttf',
+   'DATA'),
+  ('PySide6\\translations\\qt_ja.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_ja.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_ca.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_ca.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_bg.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_bg.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_ja.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_ja.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_sl.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_sl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_it.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_it.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_pt_PT.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_pt_PT.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_sv.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_sv.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_gd.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_gd.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_fa.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_fa.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_ru.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_ru.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_ka.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_ka.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_de.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_de.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_cs.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_cs.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_kk.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_kk.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_da.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_da.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_it.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_it.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_fi.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_fi.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_uk.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_uk.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_ru.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_ru.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_pl.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_pl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_zh_CN.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_zh_CN.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_zh_TW.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_zh_TW.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_lg.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_lg.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_ko.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_ko.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_cs.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_cs.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_tr.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_tr.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_es.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_es.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_pt_BR.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_pt_BR.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_en.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_en.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_bg.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_bg.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_tr.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_tr.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_uk.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_uk.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_en.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_en.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_da.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_da.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_ja.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_ja.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_nn.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_nn.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_sk.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_sk.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_hr.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_hr.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_gl.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_gl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_pl.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_pl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_hu.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_hu.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_lg.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_lg.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_nl.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_nl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_bg.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_bg.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_es.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_es.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_ar.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_ar.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_hu.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_hu.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_hr.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_hr.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_ar.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_ar.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_hu.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_hu.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_zh_TW.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_zh_TW.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_he.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_he.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_gl.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_gl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_it.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_it.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_gd.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_gd.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_kk.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_kk.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_sv.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_sv.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_lv.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_lv.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_nl.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_nl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_nn.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_nn.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_ka.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_ka.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_sk.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_sk.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_en.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_en.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_de.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_de.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_sk.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_sk.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_ar.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_ar.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_pl.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_pl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_fa.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_fa.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_tr.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_tr.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_es.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_es.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_fr.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_fr.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_ru.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_ru.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_pt_BR.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_pt_BR.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_da.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_da.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_nn.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_nn.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_fr.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_fr.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_fr.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_fr.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_sv.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_sv.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_cs.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_cs.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_ca.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_ca.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_sl.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_sl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_nl.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_nl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_de.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_de.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_zh_CN.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_zh_CN.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_fi.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_fi.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_zh_TW.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_zh_TW.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_hr.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_hr.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_kk.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_kk.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_zh_CN.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_zh_CN.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_ko.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_ko.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_lt.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_lt.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_uk.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_uk.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_he.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_he.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_lv.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_lv.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_ko.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_ko.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_pt_BR.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_pt_BR.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_ka.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_ka.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_ca.qm',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_ca.qm',
+   'DATA'),
+  ('_sounddevice_data\\portaudio-binaries\\README.md',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\_sounddevice_data\\portaudio-binaries\\README.md',
+   'DATA'),
+  ('_sounddevice_data\\portaudio-binaries\\libportaudio.dylib',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\_sounddevice_data\\portaudio-binaries\\libportaudio.dylib',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\sfc64\\LICENSE.md',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\sfc64\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\WHEEL',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\WHEEL',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\DELVEWHEEL',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\DELVEWHEEL',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\RECORD',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\RECORD',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\LICENSE.txt',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\LICENSE.txt',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\src\\highway\\LICENSE',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\src\\highway\\LICENSE',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\include\\numpy\\libdivide\\LICENSE.txt',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\include\\numpy\\libdivide\\LICENSE.txt',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\src\\npysort\\x86-simd-sort\\LICENSE.md',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\src\\npysort\\x86-simd-sort\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\mt19937\\LICENSE.md',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\mt19937\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\splitmix64\\LICENSE.md',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\splitmix64\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\entry_points.txt',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\entry_points.txt',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\INSTALLER',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\INSTALLER',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\src\\common\\pythoncapi-compat\\COPYING',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\src\\common\\pythoncapi-compat\\COPYING',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\philox\\LICENSE.md',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\philox\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\src\\umath\\svml\\LICENSE',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\src\\umath\\svml\\LICENSE',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\ma\\LICENSE',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\ma\\LICENSE',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\random\\LICENSE.md',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\random\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\REQUESTED',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\REQUESTED',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\src\\multiarray\\dragon4_LICENSE.txt',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\src\\multiarray\\dragon4_LICENSE.txt',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\distributions\\LICENSE.md',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\distributions\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\fft\\pocketfft\\LICENSE.md',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\fft\\pocketfft\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\pcg64\\LICENSE.md',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\pcg64\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\METADATA',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\METADATA',
+   'DATA'),
+  ('numpy-2.5.5.dist-info\\licenses\\numpy\\linalg\\lapack_lite\\LICENSE.txt',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\numpy-2.5.5.dist-info\\licenses\\numpy\\linalg\\lapack_lite\\LICENSE.txt',
+   'DATA'),
+  ('base_library.zip',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\build\\Voxora\\base_library.zip',
+   'DATA')],
+ [],
+ False,
+ False,
+ 1796678683,
+ [('runw.exe',
+   'C:\\Users\\ricar\\OneDrive\\Documents\\Proyecto '
+   'predeterminado\\Voxora\\.venv\\Lib\\site-packages\\PyInstaller\\bootloader\\Windows-64bit-intel\\runw.exe',
+   'EXECUTABLE')],
+ 'C:\\Users\\ricar\\AppData\\Local\\Programs\\Python\\Python313\\python313.dll')
